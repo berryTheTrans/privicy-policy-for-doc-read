@@ -1,0 +1,39 @@
+Privacy Policy — Document Reader
+
+Effective date: February 13, 2026
+
+- Overview
+  - Document Reader is a Chrome extension that opens and reads PDF files locally, with optional text‑to‑speech (TTS) and an offline AI assistant. The extension is designed to operate entirely on your device without collecting, selling, or sharing personal data.
+
+- Data We Process
+  - User‑selected files: PDFs you open are processed locally and never uploaded.
+  - Settings: Theme (light/dark), zoom level, view mode, and TTS preferences are stored locally on your device.
+  - AI context (optional): If you use AI chat, text extracted from the current document is used locally to generate answers; it is not transmitted.
+
+- Data We Do Not Collect
+  - No account information or user identifiers
+  - No browsing history or page contents from websites
+  - No analytics, telemetry, advertising data, or profiling
+
+- Network Activity
+  - The extension works offline. Some PDF rendering may fetch font or character‑map assets (e.g., cMaps) to display certain documents. These requests contain no personal data. Future builds may bundle these assets to avoid network requests entirely.
+
+- Permissions
+  - No host permissions: The extension does not access websites by default.
+  - Background service worker: Used only to initialize the UI; it does not inspect pages or intercept traffic.
+  - Content Security Policy: Allows local WebAssembly needed for offline AI and the PDF worker. No inline scripts and no remote code execution.
+
+- Data Sharing
+  - The extension does not share data with third parties. All processing occurs on your device.
+
+- Security
+  - Runs in Chrome’s extension sandbox. Data stays local. The extension avoids unsafe inline scripting and uses a restrictive CSP. Keep Chrome updated for the latest protections.
+
+- Children’s Privacy
+  - The extension does not target children and does not process children’s personal information.
+
+- Changes to This Policy
+  - If this policy changes, updates will be published along with the extension listing. Material changes will be highlighted.
+
+- Contact
+  - For privacy questions or requests, contact the developer via your preferred support email or page.
